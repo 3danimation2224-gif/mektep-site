@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <title>Кружокко катталуу</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            text-align: center;
+            background-color: #f2f2f2;
+            padding: 40px;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 10px;
+            width: 250px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🏫 №24 Базарбай Жээналиев атындагы орто мектепте уюштурулган кружокко катталуу</h1>
+
+<form action="https://formspree.io/f/xkoqyond" method="POST">
+
+    <input type="text" name="name" placeholder="Атыңызды жазыңыз" required>
+
+    <br>
+
+    <input type="text" name="class" placeholder="Классыңызды жазыңыз" required>
+
+    <br>
+
+    <select name="course" required>
+        <option value="">Кружок тандаңыз</option>
+        <option>Англис тили</option>
+        <option>Кыргыз тили</option>
+        <option>Орус тили</option>
+        <option>Дене тарбия</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">Катталуу</button>
+
+</form>
+
+<br><br>
+<a href="index.html">Башкы бетке кайтуу</a>
+
+</body>
+</html>
